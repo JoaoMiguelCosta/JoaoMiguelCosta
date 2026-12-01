@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <h1>João Costa</h1>
@@ -152,48 +153,6 @@
 
 <hr>
 
-<h3>Sunlive Group</h3>
-
-<p>Plataforma institucional multi-brand desenvolvida para representar diferentes marcas e áreas de negócio do grupo Sunlive.</p>
-
-<h4>Principais características</h4>
-
-<ul>
-  <li>Diferentes páginas e identidades visuais</li>
-  <li>Arquitetura baseada em componentes reutilizáveis</li>
-  <li>Rotas próprias para diferentes marcas</li>
-  <li>Componentes e layouts partilhados</li>
-  <li>Isolamento visual por marca</li>
-  <li>Internacionalização</li>
-  <li>Lazy loading</li>
-  <li>Navegação através de âncoras</li>
-  <li>Design responsivo</li>
-  <li>Deploy através da Vercel</li>
-</ul>
-
-<h4>Stack</h4>
-
-<p>
-  <code>React</code>
-  <code>Vite</code>
-  <code>React Router</code>
-  <code>CSS Modules</code>
-  <code>JavaScript</code>
-  <code>ESLint</code>
-  <code>Vercel</code>
-</p>
-
-<p>
-  <a href="https://github.com/JoaoMiguelCosta/Sunlive-Group">
-    <img src="https://img.shields.io/badge/Ver_c%C3%B3digo-111827?style=for-the-badge&logo=github&logoColor=white" alt="Ver código no GitHub">
-  </a>
-  <a href="https://sunlive-group.vercel.app/sunlive-group">
-    <img src="https://img.shields.io/badge/Ver_aplica%C3%A7%C3%A3o-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Ver aplicação">
-  </a>
-</p>
-
-<hr>
-
 <h2>🌐 Outros projetos publicados</h2>
 
 <table>
@@ -211,18 +170,6 @@
       <td>Website institucional desenvolvido para um negócio local e publicado num domínio próprio.</td>
       <td><a href="https://github.com/JoaoMiguelCosta/RiaCanalHairDesign">GitHub</a></td>
       <td><a href="https://www.riacanalhairdesign.pt/">Visitar</a></td>
-    </tr>
-    <tr>
-      <td><strong>WAG Training Camp</strong></td>
-      <td>Website desenvolvido para apresentação e divulgação do evento.</td>
-      <td><a href="https://github.com/JoaoMiguelCosta/wag-training-camp-sunlive">GitHub</a></td>
-      <td><a href="https://www.wagtrainingcamp.sunlive.pt/">Visitar</a></td>
-    </tr>
-    <tr>
-      <td><strong>Continental Cup</strong></td>
-      <td>Website desenvolvido para apresentação e divulgação do evento.</td>
-      <td><a href="https://github.com/JoaoMiguelCosta/continental-cup-sunlive">GitHub</a></td>
-      <td><a href="https://continentalcup.sunlive.pt/">Visitar</a></td>
     </tr>
   </tbody>
 </table>
@@ -439,48 +386,6 @@
 
 <hr>
 
-<h3>Sunlive Group</h3>
-
-<p>A multi-brand institutional platform developed to represent the different brands and business areas of the Sunlive Group.</p>
-
-<h4>Main characteristics</h4>
-
-<ul>
-  <li>Multiple pages and visual identities</li>
-  <li>Reusable component architecture</li>
-  <li>Dedicated routes for different brands</li>
-  <li>Shared components and layouts</li>
-  <li>Visual isolation between brands</li>
-  <li>Internationalisation</li>
-  <li>Lazy loading</li>
-  <li>Anchor-based navigation</li>
-  <li>Responsive design</li>
-  <li>Deployment through Vercel</li>
-</ul>
-
-<h4>Stack</h4>
-
-<p>
-  <code>React</code>
-  <code>Vite</code>
-  <code>React Router</code>
-  <code>CSS Modules</code>
-  <code>JavaScript</code>
-  <code>ESLint</code>
-  <code>Vercel</code>
-</p>
-
-<p>
-  <a href="https://github.com/JoaoMiguelCosta/Sunlive-Group">
-    <img src="https://img.shields.io/badge/View_source_code-111827?style=for-the-badge&logo=github&logoColor=white" alt="View source code">
-  </a>
-  <a href="https://sunlive-group.vercel.app/sunlive-group">
-    <img src="https://img.shields.io/badge/View_application-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="View application">
-  </a>
-</p>
-
-<hr>
-
 <h2>🌐 Other published projects</h2>
 
 <table>
@@ -498,18 +403,6 @@
       <td>Institutional website developed for a local business and published on its own domain.</td>
       <td><a href="https://github.com/JoaoMiguelCosta/RiaCanalHairDesign">GitHub</a></td>
       <td><a href="https://www.riacanalhairdesign.pt/">Visit</a></td>
-    </tr>
-    <tr>
-      <td><strong>WAG Training Camp</strong></td>
-      <td>Website developed to present and promote the event.</td>
-      <td><a href="https://github.com/JoaoMiguelCosta/wag-training-camp-sunlive">GitHub</a></td>
-      <td><a href="https://www.wagtrainingcamp.sunlive.pt/">Visit</a></td>
-    </tr>
-    <tr>
-      <td><strong>Continental Cup</strong></td>
-      <td>Website developed to present and promote the event.</td>
-      <td><a href="https://github.com/JoaoMiguelCosta/continental-cup-sunlive">GitHub</a></td>
-      <td><a href="https://continentalcup.sunlive.pt/">Visit</a></td>
     </tr>
   </tbody>
 </table>
@@ -566,4 +459,3 @@
 </div>
 
 </details>
-
